@@ -1,0 +1,181 @@
+.admin-service-requests {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.requests-header {
+    margin-bottom: 2rem;
+}
+
+.requests-title {
+    font-size: 2rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 0.5rem;
+}
+
+.requests-subtitle {
+    color: var(--text-secondary);
+}
+
+.tabs {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 1rem;
+}
+
+.tab {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    background: var(--bg-secondary);
+    color: var(--text-secondary);
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: all 0.2s;
+}
+
+.tab:hover {
+    background: var(--bg-tertiary);
+}
+
+.tab.active {
+    background: var(--accent-color);
+    color: white;
+}
+
+.requests-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.no-data {
+    text-align: center;
+    color: var(--text-secondary);
+    padding: 2rem;
+}
+
+.request-card {
+    background: var(--bg-secondary);
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+    overflow: hidden;
+}
+
+.request-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 1.5rem;
+    background: var(--bg-tertiary);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.request-id {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.status-badge {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    text-transform: capitalize;
+}
+
+.status-badge.status-pending {
+    background: rgba(255, 193, 7, 0.15);
+    color: #ffc107;
+}
+
+.status-badge.status-in_progress {
+    background: rgba(33, 150, 243, 0.15);
+    color: #2196f3;
+}
+
+.status-badge.status-completed,
+.status-badge.status-confirmed {
+    background: rgba(76, 175, 80, 0.15);
+    color: #4caf50;
+}
+
+.status-badge.status-cancelled {
+    background: rgba(244, 67, 54, 0.15);
+    color: #f44336;
+}
+
+.status-icon {
+    display: inline-block;
+}
+
+.status-icon.completed {
+    color: #4caf50;
+}
+
+.status-icon.pending {
+    color: #ffc107;
+}
+
+.status-icon.in-progress {
+    color: #2196f3;
+}
+
+.status-icon.cancelled {
+    color: #f44336;
+}
+
+.request-body {
+    padding: 1.5rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+}
+
+.request-info p {
+    margin-bottom: 0.5rem;
+    color: var(--text-secondary);
+}
+
+.request-info strong {
+    color: var(--text-primary);
+}
+
+.request-items ul {
+    margin-top: 0.5rem;
+    padding-left: 1.5rem;
+    color: var(--text-secondary);
+}
+
+.request-items strong {
+    color: var(--text-primary);
+}
+
+.request-actions {
+    display: flex;
+    gap: 0.75rem;
+    padding: 0 1.5rem 1.5rem;
+}
+
+@media (max-width: 768px) {
+    .request-body {
+        grid-template-columns: 1fr;
+    }
+
+    .tabs {
+        flex-direction: column;
+    }
+}

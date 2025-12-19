@@ -1,0 +1,11 @@
+.staff-layout {
+    display: flex;
+    height: 100vh;
+}
+
+.staff-main-content {
+    flex-grow: 1;
+    padding: 2rem;
+    overflow-y: auto;
+    background-color: #f4f7f6;
+}
